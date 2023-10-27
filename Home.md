@@ -34,6 +34,6 @@ echo "it works!"
 
 ## admonitions
 
-> ![NOTE]
+> [!NOTE]
 > An important note!
 
