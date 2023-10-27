@@ -31,3 +31,9 @@ echo "it works!"
 
 > A nice block quote.
 > With multiple lines
+
+## admonitions
+
+> ![NOTE]
+> An important note!
+
