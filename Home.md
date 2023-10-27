@@ -15,8 +15,8 @@ yep!
 
 ## Check lists?
 
-- [ ] one
-- [ ] two
+- [X] one
+- [X] two
 - [ ] three
 - [ ] four
 
