@@ -37,3 +37,9 @@ echo "it works!"
 > [!NOTE]
 > An important note!
 
+> [!IMPORTANT]
+> *actually* important
+
+> [!WARNING]
+> watch out
+
