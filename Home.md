@@ -62,3 +62,7 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+## linking to issues
+
+#12 is an important issue
