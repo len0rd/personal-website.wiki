@@ -65,4 +65,4 @@ graph TD;
 
 ## linking to issues
 
-#12 is an important issue
+[#12](../issues/12) is an important issue
